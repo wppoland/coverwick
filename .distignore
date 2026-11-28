@@ -1,5 +1,4 @@
-# Files excluded from the wp.org build. /vendor ships: after
-# `composer install --no-dev` it holds only the Composer autoloader.
+# Files excluded from the wp.org build. The plugin loads its own autoload.php, so vendor/ (dev tools) stays out.
 /.git
 /.github
 /.gitignore
@@ -34,3 +33,5 @@
 /.raw
 /languages/*.po
 /languages/*.mo
+
+/vendor
