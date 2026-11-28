@@ -99,6 +99,13 @@ The hidden product every sample line is sold as. If it is deleted, it is created
 
 Yes. The area and the sample lines show in both, and sample quantities cannot be changed in the block cart.
 
+== Screenshots ==
+
+1. The area field on a product page: type the square metres and the pieces are counted for you.
+2. The covered area shown next to each line in the cart.
+3. The "Order a sample" button with its own price, also on an out-of-stock product.
+4. Coverwick settings: area unit, default sample price, sample limit and shipping class.
+
 == Changelog ==
 
 = 0.2.1 =
