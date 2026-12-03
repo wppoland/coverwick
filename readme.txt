@@ -1,6 +1,6 @@
 === Coverwick - Square Meter Calculator and Samples for WooCommerce ===
 Contributors: motylanogha
-Tags: woocommerce, square meters, flooring, samples, calculator
+Tags: square meters, flooring, samples, calculator, measurement
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
