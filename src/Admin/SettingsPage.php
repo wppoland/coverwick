@@ -25,6 +25,7 @@ final class SettingsPage implements HasHooks
     {
         add_action('admin_menu', [$this, 'addMenuPage']);
         add_action('admin_init', [$this, 'registerSettings']);
+        add_action('admin_init', [$this, 'addPrivacyPolicyContent']);
         add_filter('plugin_action_links_' . plugin_basename(\Coverage\PLUGIN_FILE), [$this, 'actionLinks']);
     }
 
@@ -154,5 +155,24 @@ final class SettingsPage implements HasHooks
             </form>
         </div>
         <?php
+    }
+
+    /**
+     * Adds a pointer to the plugin's privacy notice to the Privacy Policy guide.
+     */
+    public function addPrivacyPolicyContent(): void
+    {
+        if (! function_exists('wp_add_privacy_policy_content')) {
+            return;
+        }
+
+        wp_add_privacy_policy_content(
+            'Coverwick - Square Meter Calculator and Samples for WooCommerce',
+            wp_kses_post(wpautop(sprintf(
+                /* translators: %s: link to the privacy notice */
+                __('What this plugin stores and sends is described at %s.', 'coverwick'),
+                '<a href="https://plogins.com/coverwick/privacy/">plogins.com/coverwick/privacy/</a>',
+            ))),
+        );
     }
 }

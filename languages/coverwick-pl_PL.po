@@ -2,11 +2,14 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: coverwick\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/coverwick\n"
+"POT-Creation-Date: 2026-12-04T13:46:22+00:00\n"
 "Language: pl_PL\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
+"|| n%100>=20) ? 1 : 2);\n"
 "X-Domain: coverwick\n"
 
 #. Plugin Name of the plugin
@@ -147,8 +150,8 @@ msgstr "Próbek w zamówieniu"
 
 #: src/Admin/SettingsPage.php:136
 msgid ""
-"Maximum number of sample lines in one cart. Each product (and variation) can"
-" be sampled once."
+"Maximum number of sample lines in one cart. Each product (and variation) can "
+"be sampled once."
 msgstr ""
 "Maksymalna liczba próbek w jednym koszyku. Każdy produkt (i wariant) można "
 "zamówić jako próbkę raz."
@@ -175,8 +178,8 @@ msgstr "Powierzchnia"
 #: src/Frontend/ProductPage.php:93
 #, php-format
 msgid ""
-"1 pc = %1$s %2$s. Enter the number of pieces or the area, the other value is"
-" calculated. Area is rounded up to a whole piece."
+"1 pc = %1$s %2$s. Enter the number of pieces or the area, the other value is "
+"calculated. Area is rounded up to a whole piece."
 msgstr ""
 "1 szt. = %1$s %2$s. Wpisz liczbę sztuk albo powierzchnię, druga wartość "
 "policzy się sama. Powierzchnia jest zaokrąglana w górę do pełnej sztuki."
@@ -243,3 +246,9 @@ msgid_plural "You can order up to %d samples per order."
 msgstr[0] "Możesz zamówić maksymalnie %d próbkę."
 msgstr[1] "Możesz zamówić maksymalnie %d próbki."
 msgstr[2] "Możesz zamówić maksymalnie %d próbek."
+
+#. translators: %s: link to the privacy notice
+#: src/Admin/SettingsPage.php:173
+#, php-format
+msgid "What this plugin stores and sends is described at %s."
+msgstr ""
