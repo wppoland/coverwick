@@ -106,6 +106,12 @@ Yes. The area and the sample lines show in both, and sample quantities cannot be
 3. The "Order a sample" button with its own price, also on an out-of-stock product.
 4. Coverwick settings: area unit, default sample price, sample limit and shipping class.
 
+== Privacy ==
+
+Coverwick stores its settings, product coverage values and the area a shopper orders as WooCommerce product, cart and order item data in your WordPress database; it sets no cookies of its own and sends no data off-site.
+
+Full details: [plogins.com/coverwick/privacy/](https://plogins.com/coverwick/privacy/)
+
 == Changelog ==
 
 = 0.2.1 =
