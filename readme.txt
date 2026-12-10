@@ -4,7 +4,7 @@ Tags: square meters, flooring, samples, calculator, measurement
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 0.2.1
+Stable tag: 0.2.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -113,6 +113,9 @@ Coverwick stores its settings, product coverage values and the area a shopper or
 Full details: [plogins.com/coverwick/privacy/](https://plogins.com/coverwick/privacy/)
 
 == Changelog ==
+
+= 0.2.2 =
+* Privacy notice: readme privacy section and a pointer in the WordPress privacy policy guide.
 
 = 0.2.1 =
 * Tested with WordPress 7.2.
