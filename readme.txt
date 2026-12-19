@@ -45,6 +45,8 @@ Coverwick is for WooCommerce shops that sell boards, panels or tiles by the piec
 * PHP: the `coverage/sample/key` filter decides which samples count as the same one (default: product, variation and attributes), e.g. one sample per colour across lengths.
 * JavaScript: the calculator box dispatches a bubbling `coverage:change` event with `{ area, pieces, perUnit, price, productId, variationId }`.
 
+Reporting a security issue: email security@wppoland.com, and under our [coordinated disclosure policy](https://plogins.com/security/) we acknowledge reports within 72 hours, assess within 5 working days, and aim to patch or withdraw a confirmed critical issue within 7 days. Security updates are provided for 5 years from the release of each major version.
+
 == Coverwick Pro ==
 
 Coverwick Pro is a separate paid plugin that extends Coverwick.
